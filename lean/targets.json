@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-002024-1A60-LeastAccumulationPointOfRegularEpisturmianDiophantineExponents",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each integer $d\\ge 2$, let $X_d$ be the set of regular episturmian words of period $d$. For a word $t\\in X_d$, let $(a_k)_{k\\ge 1}$ denote its partial quotients. Put\n$$\nK(d)=\\bigl\\{\\operatorname{dio}(t): t\\in X_d\n\\text{ and }\\bigl(d=2\\text{ or }\\limsup_{k\\to\\infty}a_k\\ge 3\\bigr)\\bigr\\}.\n$$\nDetermine the least accumulation point of $K(d)$ for every $d\\ge 2$. Give the value $\\lambda_d$ as a function of $d$ and prove that every neighborhood of $\\lambda_d$ contains a point of $K(d)$ distinct from $\\lambda_d$, and that $\\lambda_d\\le x$ for every accumulation point $x$ of $K(d)$.",
+          "title": "Least accumulation point of the Diophantine exponent spectrum of regular episturmian words",
+          "value": "Identifying the least accumulation point locates the first possible limit of distinct Diophantine exponent values in each period and quantifies how these limits vary with the period."
+        },
+        "zh": {
+          "statement": "对每个整数 $d\\ge 2$，令 $X_d$ 为周期为 $d$ 的规则上斯图姆词的集合。对 $t\\in X_d$，用 $(a_k)_{k\\ge 1}$ 表示其部分商。定义\n$$\nK(d)=\\bigl\\{\\operatorname{dio}(t): t\\in X_d,\\ \nd=2\\text{ 或 }\\limsup_{k\\to\\infty}a_k\\ge 3\\bigr\\}.\n$$\n求每个 $d\\ge 2$ 对应的 $K(d)$ 的最小聚点。给出该值 $\\lambda_d$ 关于 $d$ 的确定方式，并证明 $\\lambda_d$ 的每个邻域都含有一个异于 $\\lambda_d$ 的 $K(d)$ 中元素，且对 $K(d)$ 的每个聚点 $x$ 都有 $\\lambda_d\\le x$。",
+          "title": "规则上斯图姆词的丢番图指数谱的最小聚点",
+          "value": "确定最小聚点可以找出每个周期下互异的丢番图指数值所能趋近的最低极限，并刻画这一极限随周期的变化。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Jarkko Peltomäki"
+        ],
+        "locator": "Section Eight, Question Eight dot Six, second subquestion, preprint page forty-six",
+        "path": "README.md",
+        "prior_credit": "Jarkko Peltomäki posed the subquestion and proved that each exponent in the specified spectrum is greater than two. Yann Bugeaud and Dong Han Kim proved the optimal lower bound on the Diophantine exponent of Sturmian words.\n\nJarkko Peltomäki 提出此子问，并证明该谱中的每个指数都大于二。Yann Bugeaud 和 Dong Han Kim 证明了斯图姆词丢番图指数的最优下界。",
+        "revision": "727bf7afb97244ca9de60b0e397fda1edb892494",
+        "sha256": "277558509331613c3e2a08cd09f8923ab23fba03326dcde7d11bed7f8e86eaa4"
+      },
+      "state": "preparing",
+      "target_digest": "a09fb62945a2dbc01b5e0d6777947f26cd2864d8be11bb14fd19309bc479eb56"
+    }
+  }
 }
